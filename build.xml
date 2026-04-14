@@ -2,7 +2,7 @@
 <project name="coords-test" default="build" basedir="."
          xmlns:artifact="antlib:org.apache.maven.resolver.internal.ant">
 
-    <property name="jackson.version" value="2.12.7"/>
+    <property name="jackson.version" value="2.21.2"/>
 
     <!-- 3-part coords: group:artifact:version -->
     <artifact:dependencies pathId="compile.classpath">
