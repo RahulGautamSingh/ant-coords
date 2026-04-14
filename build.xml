@@ -12,7 +12,7 @@
 
     <!-- 4-part coords with scope: group:artifact:version:scope -->
     <artifact:dependencies pathId="test.classpath">
-        <dependency coords="org.mockito:mockito-core:5.11.0:test"/>
+        <dependency coords="org.mockito:mockito-core:5.23.0:test"/>
     </artifact:dependencies>
 
     <!-- coords with property reference in version -->
