@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="coords-test" default="build" basedir="."
+         xmlns:artifact="antlib:org.apache.maven.resolver.internal.ant">
+
+    <property name="jackson.version" value="2.12.7"/>
+
+    <!-- 3-part coords: group:artifact:version -->
+    <artifact:dependencies pathId="compile.classpath">
+        <dependency coords="junit:junit:4.13.2"/>
+        <dependency coords="org.apache.commons:commons-lang3:3.12.0"/>
+    </artifact:dependencies>
+
+    <!-- 4-part coords with scope: group:artifact:version:scope -->
+    <artifact:dependencies pathId="test.classpath">
+        <dependency coords="org.mockito:mockito-core:5.11.0:test"/>
+    </artifact:dependencies>
+
+    <!-- coords with property reference in version -->
+    <artifact:dependencies pathId="jackson.classpath">
+        <dependency coords="com.fasterxml.jackson.core:jackson-databind:${jackson.version}"/>
+    </artifact:dependencies>
+
+    <target name="build">
+        <echo message="Build with coords syntax"/>
+    </target>
+</project>
